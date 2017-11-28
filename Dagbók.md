@@ -9,3 +9,7 @@ Bætti efni við vefsíðuna
 23.11.17
 Vilmantas
 Klára vefsíðu
+
+28.11.17
+Vilmantas
+Mæta í tíma og klára að setja upp github
